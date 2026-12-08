@@ -1,0 +1,15 @@
+# Publish only explicitly approved P1 deliverables.
+# Later phases and local research materials remain untracked until approved.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/lean-toolchain
+!/lakefile.toml
+!/lake-manifest.json
+!/P1.lean
+!/P1/
+/P1/*
+!/P1/README.md
+!/P1/DiscreteGronwall.lean
+!/P1/Practice.lean
